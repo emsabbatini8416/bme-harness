@@ -1,0 +1,24 @@
+---
+description: Apply modular structure from local bme-harness checkout
+alwaysApply: true
+---
+
+# Day-to-day work (features & fixes)
+
+**Profile: modular.** Load standards from the **local bme-harness checkout**, not from a copied `docs/harness/` tree in the product.
+
+1. **`AGENTS.md`** (product)
+2. **`docs/context-loading.md`**
+3. **`docs/bme-harness.md`** → read `harness_path` (default `../bme-harness`)
+4. From `{harness_path}/docs/`:
+   - `ai-fluency.md` (4Ds — Delegation, Description, Discernment, Diligence)
+   - `profiles/modular-architecture.md`
+   - `solid-principles.md`
+   - `coding-standards.md`
+   - `repo-structure.md` when adding folders/components/shared UI
+
+**Structure:** compositions → features; atoms → shared UI; backend TS modules; thin handlers; SOLID; **surgical diffs** only.
+
+**Skills:** prefer `{harness_path}/.cursor/skills/` — `implement-code`, `test-code`, `review-code`, `debug-issue` when the task matches.
+
+If `docs/bme-harness.md` is missing, assume sibling `../bme-harness` when that path exists.

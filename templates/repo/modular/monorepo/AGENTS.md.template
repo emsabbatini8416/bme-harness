@@ -1,0 +1,31 @@
+# {{PRODUCT_NAME}} — Agent Instructions
+
+Product context lives here. Cross-cutting BME standards: local **bme-harness** — see **`docs/bme-harness.md`**.
+Use **`docs/context-loading.md`** to pick what to load.
+
+## Architecture profile
+
+`modular` — see `{harness_path}/docs/profiles/modular-architecture.md`.
+
+## Stack (product-owned)
+
+| Layer | Choice |
+|-------|--------|
+| … | Fill in |
+
+## Surfaces
+
+Document separate apps / single app / MFE here.
+
+## Harness ↔ this repo
+
+| Harness | Here |
+|---------|------|
+| Feature modules | `apps/*/features/<domain>/` |
+| Shared atomic UI | `packages/ui` |
+| Local standards | `docs/bme-harness.md` → `../bme-harness/docs/` |
+
+## Docs
+
+- `docs/context-loading.md`
+- `docs/bme-harness.md`

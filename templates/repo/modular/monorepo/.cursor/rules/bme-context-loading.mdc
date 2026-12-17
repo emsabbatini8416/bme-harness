@@ -1,0 +1,11 @@
+---
+description: Load product context + local bme-harness standards
+alwaysApply: true
+---
+
+# Context loading
+
+- Always follow **`AGENTS.md`**.
+- Use **`docs/context-loading.md`**; standards from **`docs/bme-harness.md`** → `{harness_path}/docs/` (default `../bme-harness`).
+- Do **not** copy harness docs into this repo as `docs/harness/`.
+- On features/fixes: follow **`day-to-day-modular`**.

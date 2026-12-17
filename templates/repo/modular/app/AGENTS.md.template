@@ -1,0 +1,22 @@
+# {{PRODUCT_NAME}} — Agent Instructions
+
+Standards: local **bme-harness** via **`docs/bme-harness.md`**. Brand/product visuals: local docs. Task routing: **`docs/context-loading.md`**.
+
+## Architecture profile
+
+`modular` (single-app variant) — `{harness_path}/docs/profiles/modular-architecture.md`.
+
+## Stack (product-owned)
+
+| Layer | Choice |
+|-------|--------|
+| … | Fill in |
+
+## Layout map
+
+| Harness | Here |
+|---------|------|
+| Features | `features/<domain>/` or `components/sections/` |
+| Shared UI | `modules/ui` / `components/ui` |
+
+Follow `{harness_path}/docs/frontend-quality.md` and `ui-rules.md` for public UI. Product brand: local `docs/visual-guidelines.md` when present.

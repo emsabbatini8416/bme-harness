@@ -1,0 +1,12 @@
+---
+description: Load product context + local bme-harness standards
+alwaysApply: true
+---
+
+# Context loading
+
+- Always follow **`AGENTS.md`**.
+- Use **`docs/context-loading.md`**; standards from **`docs/bme-harness.md`** → `{harness_path}/docs/`.
+- Public UI: `{harness_path}/docs/frontend-quality.md` + `ui-rules.md`.
+- Do **not** mirror harness docs into this repo.
+- On features/fixes: follow **`day-to-day-modular`**.

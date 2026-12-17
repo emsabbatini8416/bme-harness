@@ -1,0 +1,32 @@
+# Context loading
+
+## Always
+
+| File | Why |
+|------|-----|
+| `AGENTS.md` | Product |
+| `docs/bme-harness.md` | `harness_path` + profile |
+
+## Default for features / fixes
+
+| File | Why |
+|------|-----|
+| `{harness_path}/docs/profiles/modular-architecture.md` | Features/domains + shared UI |
+| `{harness_path}/docs/solid-principles.md` | Design bar |
+| `{harness_path}/docs/coding-standards.md` | TS / imports / surgical diffs |
+| `{harness_path}/docs/frontend-quality.md` + `ui-rules.md` | Public UI bar |
+| `{harness_path}/docs/repo-structure.md` | When adding folders / shared UI atoms |
+
+Resolve `{harness_path}` from `docs/bme-harness.md` (default `../bme-harness`).
+
+## By task
+
+| Task | Docs under `{harness_path}/docs/` |
+|------|-----------------------------------|
+| Any UI | `frontend-quality.md`, `ui-rules.md`, `frontend-architecture.md` |
+| Structure / TS | `profiles/modular-architecture.md`, `repo-structure.md`, `coding-standards.md` |
+| Backend | `backend-architecture.md`, `api-conventions.md` |
+
+Stack / domain → **product** `docs/` (not the harness).
+
+New modules: modular-architecture + repo-structure.

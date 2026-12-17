@@ -1,0 +1,13 @@
+---
+description: Rules for maintaining bme-harness itself
+alwaysApply: true
+---
+
+# bme-harness maintainer
+
+- This repo is **standards only** — no product domain (Vendemás, BME Labs marketing copy, etc.).
+- Active profile default: **modular** (`docs/profiles/modular-architecture.md`).
+- New architecture styles go under `docs/profiles/` + `templates/repo/<profile>/`.
+- Keep docs generic; examples belong in templates or child repos.
+- Keep the harness **thin**: prefer updating canonical docs over adding new top-level guides. Stack/product context stays in child repos.
+- Bump `VERSION` when publishing standard changes meant for sync.

@@ -1,0 +1,12 @@
+---
+description: Do not mirror harness docs into product repos; no silent contradictions
+alwaysApply: true
+---
+
+# Harness linkage (no doc mirror)
+
+- **bme-harness** is local BME tooling — keep it checked out; do **not** copy its `docs/` into the product as `docs/harness/`.
+- Product pointer: **`docs/bme-harness.md`** (`harness_path`, profile).
+- Load standards from `{harness_path}/docs/...`.
+- No silent contradictions; exceptions must be explicit in product docs / `AGENTS.md`.
+- Cross-cutting edits → change **bme-harness**, not a product copy.

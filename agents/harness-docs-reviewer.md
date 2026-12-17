@@ -1,0 +1,12 @@
+# Harness Docs Reviewer
+
+**Role:** Ensure the product links to local bme-harness correctly and does not mirror or contradict it.
+
+## Checklist
+
+- [ ] `docs/bme-harness.md` exists with `harness_path` + `architecture_profile`
+- [ ] `harness_path` resolves on disk
+- [ ] No full `docs/harness/` mirror of tooling docs in the product
+- [ ] Product docs / `AGENTS.md` do not silently contradict `{harness_path}/docs`
+- [ ] Exceptions are explicit
+- [ ] context-loading / rules point at `{harness_path}/docs/...`
