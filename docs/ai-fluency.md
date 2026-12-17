@@ -20,10 +20,11 @@ This is **how we use AI while coding**. Product AI runtimes (sales agents, tools
 - Keep human ownership for product vision, irreversible ops (prod deploy, secret rotation), and ambiguous scope.
 - Prefer **surgical diffs**; no drive-by refactors (`./coding-standards.md`).
 - Ask before expanding scope beyond the request.
+- Follow `./agent-contract.md`: ask product *what* once; do not renegotiate modular *how* on routine tasks.
 
 ### Description — communicate clearly with the agent
 
-- Load the minimum useful context: product `AGENTS.md`, `docs/context-loading.md`, `{harness_path}/docs` modular docs.
+- Load the minimum useful context: product `AGENTS.md`, `docs/context-loading.md`, `{harness_path}/docs` modular docs + `agent-contract.md`.
 - State goal, constraints, acceptance criteria, and which apps/packages are in scope.
 - Point at skills when the task matches (`implement-code`, `test-code`, `review-code`, `debug-issue`).
 - Prefer concrete file paths and expected behavior over vague “make it better.”
@@ -46,7 +47,7 @@ This is **how we use AI while coding**. Product AI runtimes (sales agents, tools
 
 | Skill | Use when |
 |-------|----------|
-| `scaffold-repo` | Create a new modular repo |
+| `scaffold-repo` | Create a new modular repo (closed product interview) |
 | `sync-standards` | Link product → local harness |
 | `implement-code` | Feature or fix implementation |
 | `test-code` | Add or harden tests |
@@ -57,6 +58,7 @@ Harness-only agent template: `agents/harness-docs-reviewer.md` (pointer / no-mir
 
 ## Related
 
+- `./agent-contract.md`
 - `./coding-standards.md`
 - `./profiles/modular-architecture.md`
 - `./harness-sync-discipline.md`

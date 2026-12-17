@@ -11,6 +11,8 @@
 
 | File | Why |
 |------|-----|
+| `{harness_path}/docs/agent-contract.md` | Ask once / execute / escape hatch |
+| `{harness_path}/docs/ai-fluency.md` | 4Ds collaboration |
 | `{harness_path}/docs/profiles/modular-architecture.md` | Features/domains + shared UI + modular TS backend |
 | `{harness_path}/docs/solid-principles.md` | Design bar |
 | `{harness_path}/docs/repo-structure.md` | When adding folders, packages, or shared UI atoms |

@@ -3,6 +3,8 @@
 Product context lives here. Cross-cutting BME standards: local **bme-harness** — see **`docs/bme-harness.md`**.
 Use **`docs/context-loading.md`** to pick what to load.
 
+Agent behavior: `{harness_path}/docs/agent-contract.md` — interview product *what* once at scaffold; apply modular *how* day-to-day; layout exceptions only via ADR.
+
 ## Architecture profile
 
 `modular` — see `{harness_path}/docs/profiles/modular-architecture.md`.
@@ -11,11 +13,11 @@ Use **`docs/context-loading.md`** to pick what to load.
 
 | Layer | Choice |
 |-------|--------|
-| … | Fill in |
+| … | Fill in (from scaffold interview) |
 
 ## Surfaces
 
-Document separate apps / single app / MFE here.
+Document separate apps / single app / MFE here (from scaffold interview).
 
 ## Harness ↔ this repo
 
@@ -29,3 +31,7 @@ Document separate apps / single app / MFE here.
 
 - `docs/context-loading.md`
 - `docs/bme-harness.md`
+
+## Exceptions
+
+If this repo intentionally diverges from modular layout, add `docs/adr-layout-exception.md` from the harness template and link it here.

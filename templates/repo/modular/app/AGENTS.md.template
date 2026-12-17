@@ -2,6 +2,8 @@
 
 Standards: local **bme-harness** via **`docs/bme-harness.md`**. Brand/product visuals: local docs. Task routing: **`docs/context-loading.md`**.
 
+Agent behavior: `{harness_path}/docs/agent-contract.md` — interview product *what* once at scaffold; apply modular *how* day-to-day; layout exceptions only via ADR.
+
 ## Architecture profile
 
 `modular` (single-app variant) — `{harness_path}/docs/profiles/modular-architecture.md`.
@@ -10,7 +12,11 @@ Standards: local **bme-harness** via **`docs/bme-harness.md`**. Brand/product vi
 
 | Layer | Choice |
 |-------|--------|
-| … | Fill in |
+| … | Fill in (from scaffold interview) |
+
+## Surfaces
+
+Document single app / extra surfaces here (from scaffold interview).
 
 ## Layout map
 
@@ -20,3 +26,7 @@ Standards: local **bme-harness** via **`docs/bme-harness.md`**. Brand/product vi
 | Shared UI | `modules/ui` / `components/ui` |
 
 Follow `{harness_path}/docs/frontend-quality.md` and `ui-rules.md` for public UI. Product brand: local `docs/visual-guidelines.md` when present.
+
+## Exceptions
+
+If this repo intentionally diverges from modular layout, add `docs/adr-layout-exception.md` from the harness template and link it here.

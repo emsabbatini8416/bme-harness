@@ -8,5 +8,6 @@
 - [ ] `harness_path` resolves on disk
 - [ ] No full `docs/harness/` mirror of tooling docs in the product
 - [ ] Product docs / `AGENTS.md` do not silently contradict `{harness_path}/docs`
-- [ ] Exceptions are explicit
-- [ ] context-loading / rules point at `{harness_path}/docs/...`
+- [ ] Exceptions are explicit (layout → product ADR, not silent drift)
+- [ ] context-loading / rules point at `{harness_path}/docs/...` including `agent-contract.md`
+- [ ] Day-to-day rules do not re-interview modular folder conventions

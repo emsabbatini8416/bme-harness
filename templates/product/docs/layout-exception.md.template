@@ -1,0 +1,32 @@
+# ADR: layout exception to harness modular
+
+**Status:** accepted  
+**Date:** {{DATE}}  
+**Product:** {{PRODUCT_NAME}}
+
+## Context
+
+This repo intentionally **does not** follow the default BME modular layout
+(`features/<domain>/` compositions + shared atomic UI) for the scope below.
+
+## Decision
+
+Describe the alternate convention (folders, ownership, where compositions vs atoms live):
+
+- …
+
+## Scope
+
+- In scope: …
+- Out of scope (still modular): …
+
+## Consequences
+
+- Agents must follow **this ADR** + product `AGENTS.md` instead of default modular placement for in-scope work.
+- Do not fork a new harness profile unless another product reuses the same convention.
+- Revisit if the exception grows beyond this scope.
+
+## Links
+
+- Harness contract: `{harness_path}/docs/agent-contract.md`
+- Modular profile (default elsewhere): `{harness_path}/docs/profiles/modular-architecture.md`

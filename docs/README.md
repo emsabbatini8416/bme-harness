@@ -1,12 +1,13 @@
 # bme-harness documentation
 
-**Harness = how** (modular structure, SOLID, sync, AI fluency). **Product repos = what** (stack, domain, runtime matrices).
+**Harness = how** (modular structure, SOLID, sync, AI fluency, agent contract). **Product repos = what** (stack, domain, runtime matrices).
 
 ## Canonical (start here — keep this set small)
 
 | Doc | Topic |
 |-----|-------|
 | [getting-started.md](./getting-started.md) | From-scratch bootstrap |
+| [agent-contract.md](./agent-contract.md) | Ask once / execute / escape hatch |
 | [ai-fluency.md](./ai-fluency.md) | 4Ds — how humans and agents collaborate |
 | [profiles/modular-architecture.md](./profiles/modular-architecture.md) | Modular profile (web + mobile) |
 | [solid-principles.md](./solid-principles.md) | SOLID |
@@ -19,6 +20,8 @@
 ## Product-owned (not decided here)
 
 Styling framework, exact stack versions, brand, domain rules, BFF vs Edge matrices, data-layer recipes (e.g. RLS), AI product runtimes, product governance agents → product `AGENTS.md` + product `docs/` / `agents/`.
+
+Layout exceptions → product ADR from `templates/product/docs/layout-exception.md.template`.
 
 ## Reference (on-demand only)
 
@@ -38,7 +41,7 @@ Load when the task needs them — **not** required to bootstrap a repo.
 
 | Skill | Topic |
 |-------|-------|
-| `scaffold-repo` | New modular repo |
+| `scaffold-repo` | New modular repo (closed product interview) |
 | `sync-standards` | Link product → harness |
 | `implement-code` | Feature / fix implementation |
 | `test-code` | Tests / regression coverage |

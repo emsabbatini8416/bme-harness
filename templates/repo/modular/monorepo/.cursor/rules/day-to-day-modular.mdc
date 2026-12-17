@@ -7,10 +7,13 @@ alwaysApply: true
 
 **Profile: modular.** Load standards from the **local bme-harness checkout**, not from a copied `docs/harness/` tree in the product.
 
+Follow `{harness_path}/docs/agent-contract.md`: **apply** modular how; **do not** re-interview stack or folder conventions when product context exists.
+
 1. **`AGENTS.md`** (product)
 2. **`docs/context-loading.md`**
 3. **`docs/bme-harness.md`** → read `harness_path` (default `../bme-harness`)
 4. From `{harness_path}/docs/`:
+   - `agent-contract.md` (ask once / execute / escape hatch)
    - `ai-fluency.md` (4Ds — Delegation, Description, Discernment, Diligence)
    - `profiles/modular-architecture.md`
    - `solid-principles.md`
@@ -19,6 +22,8 @@ alwaysApply: true
 
 **Structure:** compositions → features; atoms → shared UI; backend TS modules; thin handlers; SOLID; **surgical diffs** only.
 
-**Skills:** prefer `{harness_path}/.cursor/skills/` — `implement-code`, `test-code`, `review-code`, `debug-issue` when the task matches.
+**Do not ask** “features or shared UI?” on routine work. If the human wants a different layout, use the layout-exception ADR path in `agent-contract.md`.
+
+**Skills:** prefer `{harness_path}/.cursor/skills/` — `implement-code`, `test-code`, `review-code`, `debug-issue` when the task matches. Use `scaffold-repo` only for new repos (closed product interview there).
 
 If `docs/bme-harness.md` is missing, assume sibling `../bme-harness` when that path exists.

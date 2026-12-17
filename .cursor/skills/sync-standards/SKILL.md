@@ -30,9 +30,10 @@ harness_version: <VERSION from harness>
    - `day-to-day-modular.mdc`
    - `solid-principles.mdc`
    - `harness-docs-sync.mdc` (no-mirror / no-contradiction)
-3. Ensure child **`docs/context-loading.md`** and **`AGENTS.md`** point at `{harness_path}/docs/...` for **modular** structure, SOLID, coding, FE quality — not stack/runtime matrices (those stay in product docs).
+3. Ensure child **`docs/context-loading.md`** and **`AGENTS.md`** point at `{harness_path}/docs/...` for **modular** structure, SOLID, coding, FE quality, **`agent-contract.md`**, and **`ai-fluency.md`** — not stack/runtime matrices (those stay in product docs).
 4. If an old **`docs/harness/`** directory exists in the child, **delete it** (obsolete mirror).
 5. Remove obsolete **`docs/harness-version.md`** if replaced by `docs/bme-harness.md`.
+6. Remind day-to-day rules: do **not** re-interview modular folder conventions; layout exceptions → product ADR from `templates/product/docs/layout-exception.md.template`.
 
 ## Do not
 
@@ -40,7 +41,8 @@ harness_version: <VERSION from harness>
 - Copy generic AI skills into the product
 - Overwrite product `AGENTS.md`, domain docs, or product Cursor skills
 - Reintroduce stack docs (Edge/Next matrices, RLS baselines, AI outbox) into harness from the product
+- Soften modular defaults into “ask features vs shared UI every time”
 
 ## Optional
 
-Link `{harness_path}/agents/harness-docs-reviewer.md` and `{harness_path}/docs/ai-fluency.md` from product context-loading when useful. Do **not** copy product domain governors into the harness; do not invent stack docs.
+Link `{harness_path}/agents/harness-docs-reviewer.md` and `{harness_path}/docs/ai-fluency.md` / `agent-contract.md` from product context-loading when useful. Do **not** copy product domain governors into the harness; do not invent stack docs.
