@@ -33,5 +33,6 @@ Agents resolve docs as `{harness_path}/docs/profiles/modular-architecture.md`, e
 - Duplicating standards in the product until they diverge
 - Contradicting the harness without an explicit exception (layout → ADR from `templates/product/docs/layout-exception.md.template`)
 - Re-asking modular folder conventions when `AGENTS.md` + pointer already exist
+- Inventing a default framework when scaffolding (tech comes from interview only)
 
-See also: `./agent-contract.md`.
+See also: `./agent-contract.md`, `./scaffold-stack-materialization.md`.

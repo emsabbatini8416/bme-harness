@@ -1,0 +1,5 @@
+# {{PRODUCT_NAME}}
+
+Product repo scaffolded with BME modular layout. Standards: local **bme-harness** via `docs/bme-harness.md`.
+
+Stack and surfaces are defined in `AGENTS.md` (from scaffold interview — not harness defaults).

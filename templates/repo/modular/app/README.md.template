@@ -1,0 +1,5 @@
+# {{PRODUCT_NAME}}
+
+Single-app modular scaffold. Standards: local **bme-harness** via `docs/bme-harness.md`.
+
+Stack is defined in `AGENTS.md` (scaffold interview — not a harness default).

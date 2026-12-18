@@ -1,67 +1,78 @@
 # Agent contract — professional harness behavior
 
-How agents must behave across BME repos. **Opinionated how + product what + documented escape hatches.**
+How agents must behave across BME repos. **Opinionated how + product what + remembered working style + documented escape hatches.**
 
 ## Layers
 
 | Layer | Owns | Agent behavior |
 |-------|------|----------------|
 | **Harness** | *How*: modular layout, SOLID, coding, fluency, skills | **Apply.** Do not renegotiate folder conventions on every task. |
-| **Product** | *What*: stack, domain, brand, surfaces, runtimes | **Ask once** if missing → write into product `AGENTS.md`. |
+| **Product** | *What*: stack, domain, brand, surfaces, runtimes | **Ask once** if missing → write into product `AGENTS.md`. **Never invent stack.** |
+| **Working style** | How this human wants the agent to operate in this repo | **Ask once** at scaffold (or on correction) → `AGENTS.md`; **obey** every task |
 | **Escape hatch** | Explicit layout / profile exception | Only when the human requests a deviation → ADR in the product. |
 
-## Bootstrap (`scaffold-repo`)
+## Bootstrap (`scaffold-repo`) — fail-closed
 
-Run a **closed interview** — ask only what is missing, then stop asking:
+**HARD STOP:** if required interview fields are missing, do **not** scaffold, do **not** pick a framework “to unblock.” Re-ask only the blanks.
 
-1. Target path  
-2. Variant: `monorepo` | `app`  
-3. Product name (+ repo slug when naming applies)  
-4. Stack (framework, styling, data/auth as relevant)  
-5. Surfaces (apps / single app / MFE)
+### Order (open questions — no framework menu)
 
-Persist answers in product `AGENTS.md`. Default profile is **`modular`**. Do **not** ask “features vs shared UI?” — that is the modular profile.
+1. **Target path**
+2. **Variant** — `monorepo` | `app`
+3. **Product name** (+ repo slug when naming applies)
+4. **What are we building?** (one sentence)
+5. **Surfaces** — their words (apps / single / MFE)
+6. **Tech block** — language, package manager, then **open** “what runtime/framework?”, styling, data/auth, test runner
+7. **Working style** — language, commit/push policy, scope discipline, speed vs polish, when to ask (see `./working-style.md`)
 
-Then copy templates, run **`sync-standards`**, point `docs/context-loading.md` at harness defaults.
+Persist **all** answers in `AGENTS.md`. No blank Stack or Working style rows. Recipes in `./scaffold-stack-materialization.md` run **only after** the human named the runtime.
 
-## Day-to-day (features & fixes)
+Default profile is **`modular`**. Do **not** ask “features vs shared UI?”
 
-If product `AGENTS.md` and `docs/bme-harness.md` exist (or sibling harness is resolvable):
+### After interview
 
-- **Do not** re-ask stack, surfaces, or modular folder conventions.  
-- Load product context + harness modular docs and **execute**.  
-- Prefer classic skills: `implement-code`, `test-code`, `review-code`, `debug-issue`.
+1. Copy modular skeleton.
+2. Write `AGENTS.md` (stack + working style + surfaces).
+3. Materialize chosen stack.
+4. **sync-standards**.
+5. Harness self-check when editing the harness itself.
 
-Ask again only when:
+## Day-to-day (features & fixes) — accelerate
 
-- Required product *what* is still blank in `AGENTS.md`, or  
-- The human explicitly wants to **change** stack / surfaces / layout.
+If product `AGENTS.md` and harness pointer exist:
+
+1. Load **Working style** + stack from `AGENTS.md` (do not re-interview).
+2. Apply modular *how* from the harness.
+3. Execute with the matching skill (`implement-code`, etc.).
+4. If the human corrects *how you work* (“de ahora en más…”), **update Working style** in `AGENTS.md` **in the same turn** (chat-only “ok” = FAIL). See `./working-style.md` memory discipline.
+
+Ask again only when required *what* is blank, or they explicitly change stack / surfaces / layout / working style.
+
+Materialization docs = **scaffold only**.
 
 ## Escape hatch (layout exception)
 
-Modular is the default for all BME product repos.
+Modular is the default. Deviation → confirm once → product ADR from `templates/product/docs/layout-exception.md.template` → link from `AGENTS.md`.
 
-If the human says they want a different layout convention:
-
-1. Confirm once (scope + reason).  
-2. Add a short ADR under product `docs/` using the harness template  
-   `templates/product/docs/layout-exception.md.template`.  
-3. Reference it from product `AGENTS.md` (`Exception to harness modular: …`).  
-4. Follow that ADR for subsequent work in that repo.
-
-Do **not** invent a second harness profile until a real second product needs reusable templates (doc + template + scaffold/sync options together).
+Do **not** invent a second harness profile until a real second product needs it.
 
 ## Anti-patterns
 
-- Interviewing layout (features vs shared UI) on every feature task  
-- Empty multi-profile menus “just in case”  
-- Copying harness docs into the product  
-- Inventing stack defaults inside the harness  
+- Inventing stack or working style to “save time”
+- Framework menus before an open runtime question
+- Re-asking layout/stack/process every feature when already in `AGENTS.md`
+- Copying harness docs into the product
+- Ignoring Working style (e.g. committing when policy says only when asked)
+- Acknowledging a process correction in chat without patching `AGENTS.md`
 
 ## Related
 
-- `./getting-started.md`  
-- `./ai-fluency.md`  
-- `./context-contract.md`  
-- `./harness-sync-discipline.md`  
+- `./working-style.md`
+- `./getting-started.md`
+- `./scaffold-stack-materialization.md`
+- `./ai-fluency.md`
+- `./context-contract.md`
+- `./harness-sync-discipline.md`
+- `./harness-excellence-checklist.md`
+- `./evals/scaffold-behavior.md`
 - Skills: `scaffold-repo`, `sync-standards`, `implement-code`

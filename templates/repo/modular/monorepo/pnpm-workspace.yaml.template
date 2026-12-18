@@ -1,0 +1,5 @@
+# Filled during stack materialization when the interview chose pnpm workspaces.
+# packages:
+#   - "apps/*"
+#   - "packages/*"
+packages: []

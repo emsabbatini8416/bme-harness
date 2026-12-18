@@ -3,63 +3,105 @@ name: scaffold-repo
 description: >-
   Scaffold a new BME product repo from modular templates (features + shared UI).
   Use when creating a repository, "arma un app", bootstrap from harness, monorepo
-  or single-app under the modular profile. Runs a closed product interview, then
-  applies modular how without negotiating folder conventions.
+  or single-app under the modular profile. Fail-closed closed interview: tech and
+  working style must be answered by the human — never invent stack. Then
+  materialize and sync.
 ---
 
 # Scaffold repo
 
-**Profile today: `modular` only.** Structure the repo and components for that profile. Do not scaffold unused future profiles.
+**Profile today: `modular` only.** Do not scaffold unused future profiles.
 
-Follow `{harness_path}/docs/agent-contract.md`.
+Follow `{harness_path}/docs/agent-contract.md`, `{harness_path}/docs/working-style.md`, and `{harness_path}/docs/scaffold-stack-materialization.md`.
 
 ## Intent
 
-When the user asks to create an app/repo:
+1. Apply modular shape **without** asking for folder conventions.
+2. Run a **fail-closed interview** (product + tech + working style). **HARD STOP** if required answers are missing — do not copy skeleton or invent stack.
+3. Copy skeleton → write `AGENTS.md` (stack + working style) → **materialize** → **sync-standards**.
 
-1. Apply modular shape **without** asking for folder conventions (features vs shared UI).
-2. Run a **closed interview** for product *what* — ask only missing items → `AGENTS.md`.
-3. Link the repo to the local harness via **sync-standards**.
+## HARD STOP (non-negotiable)
+
+**Do not** create files, assume a framework, or “be helpful” with a default stack if any required interview field is blank.
+
+If the human skips or says “vos elegí”:
+
+1. Refuse to invent.
+2. Re-ask only the missing fields.
+3. Resume only when every required field is filled.
+
+Forbidden: “I’ll use Vite/Next/Expo so we can continue.”
 
 ## Closed interview (ask only what’s missing)
 
-| # | Ask | Persist |
-|---|-----|---------|
+Ask in **open questions**. Do **not** present a framework menu (no “Next vs Vite vs Expo?” as the first tech question).
+
+| # | Ask (open) | Persist |
+|---|------------|---------|
 | 1 | **Target path** | filesystem |
-| 2 | **Variant** — `monorepo` or `app` | template choice |
-| 3 | **Product name** (+ **repo slug** if naming applies — `docs/repo-naming.md`) | `AGENTS.md` |
-| 4 | **Stack** — framework, styling, data/auth as relevant | `AGENTS.md` |
-| 5 | **Surfaces** — separate apps / single app / MFE | `AGENTS.md` |
+| 2 | **Variant** — `monorepo` or `app` | template |
+| 3 | **Product name** (+ slug if naming applies) | `AGENTS.md` |
+| 4 | **What are we building?** (one sentence: problem / surface) | `AGENTS.md` vision |
+| 5 | **Surfaces** — separate apps / single app / MFE (their words) | `AGENTS.md` |
+| 6 | **Tech block** (required — see below) | Stack table |
+| 7 | **Working style** (required — see below) | Working style section |
 
-**Do not ask:** features vs shared UI, SOLID, or whether to use modular — those are harness defaults.
+### Tech block — problem then runtime (no menu)
 
-If the human explicitly wants a **non-modular layout**, stop normal scaffold assumptions: confirm once, then after scaffold add a layout-exception ADR from `templates/product/docs/layout-exception.md.template` and link it from `AGENTS.md`. Prefer modular unless they insist.
+Order matters:
 
-Profile defaults to **`modular`**. Only use another profile if the user explicitly adopts one that already has templates.
+1. Language — confirm (TypeScript strongly preferred; they must say).
+2. Package manager — they name it (`pnpm` may be *mentioned* as common, never forced).
+3. **App runtime(s)** — open: “What runtime/framework should this use?” They name it. Do not list options unless they ask for examples.
+4. Styling / UI kit — they name it (or “none yet”).
+5. Data / auth / backend ingress — they name it (or “none for now”).
+6. Test runner — they name it.
 
-## Structure to create
+Blank → HARD STOP / re-ask. Recipes in `scaffold-stack-materialization.md` apply **only after** they named the runtime.
+
+### Working style block (accelerate later chats)
+
+Open questions; persist in `AGENTS.md`:
+
+- Reply language (e.g. Spanish) / docs language (e.g. English)
+- Commits: only when asked? Pushes?
+- Scope: surgical only? Ask before expanding?
+- Speed vs polish preference
+- When the agent must stop and ask
+- Anything else: “How do you want me to work with you in this repo?”
+
+**Do not ask:** features vs shared UI, SOLID, modular yes/no.
+
+Layout exception: only if they explicitly reject modular — then ADR path after scaffold.
+
+## Structure to create (skeleton — always)
 
 | Path | Role |
 |------|------|
-| `apps/*` or `app/` | Orchestration / routes |
-| `features/<domain>/` or `apps/<app>/features/<domain>/` | Feature compositions |
-| `packages/ui` or `components/ui` / `modules/ui` | Atomic shared components only |
-| `docs/`, `AGENTS.md` | Product context |
-| After sync: `docs/bme-harness.md` | Pointer to local harness checkout |
+| `apps/*` or `app/` / `src/` | Orchestration (stack in materialize) |
+| `features/<domain>/` | Feature compositions |
+| `packages/ui` or `modules/ui` | Atomic shared UI |
+| `packages/shared` (monorepo) | Contracts stub |
+| `docs/`, `AGENTS.md` | Product + working style |
+| `docs/bme-harness.md` | After sync |
 
 ## Steps
 
-1. Complete the closed interview (skip answers the user already gave).
+1. Interview until **complete** (HARD STOP if not).
 2. Copy `templates/repo/modular/<variant>/`.
-3. Replace `{{PRODUCT_NAME}}`, `{{PRODUCT_SLUG}}`.
-4. Write `AGENTS.md` with stack + surfaces + pointer to modular layout (and exception ADR link if any).
-5. Ensure features + shared UI paths exist.
-6. Run **sync-standards** (`architecture_profile: modular`).
-7. Point `docs/context-loading.md` at modular defaults + `agent-contract.md` / `ai-fluency.md`.
-8. No first commit unless the user asks.
+3. Replace placeholders; drop `.template` suffixes; fill Stack + Working style (no `{{…}}` left, no `…` placeholders).
+4. Materialize stack per interview only (`scaffold-stack-materialization.md`).
+5. **sync-standards**.
+6. Point context-loading at contract + fluency + working-style doc.
+7. Run behavioral eval `{harness_path}/docs/evals/scaffold-behavior.md` (all 5 checks PASS) and note evidence.
+8. Verify Done when. No commit unless Working style / user says to commit.
 
-## Components rule (bake into AGENTS / layout)
+## Done when (fail-closed)
 
-- New **UI compositions / screens / sections** → feature folder.
-- New **atoms** (Button, Input, …) → shared UI only; wire project styling there.
-- Do not put domain screens inside shared UI.
+- [ ] No HARD STOP fields blank; Stack + Working style fully written
+- [ ] No leftover `{{PLACEHOLDER}}` or “Fill in” / “…” in Stack rows
+- [ ] Skeleton dirs present; stack materialized; scripts wired as applicable
+- [ ] `docs/bme-harness.md` present; day-to-day loads agent-contract
+- [ ] Stack matches **their** answers — not an agent default
+- [ ] Working style present so later chats can accelerate without re-asking process
+- [ ] **`docs/evals/scaffold-behavior.md` — all 5 items PASS** (open runtime, HARD STOP, working style, no invented default, memory path)

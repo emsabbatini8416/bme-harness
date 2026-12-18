@@ -20,7 +20,7 @@ This is **how we use AI while coding**. Product AI runtimes (sales agents, tools
 - Keep human ownership for product vision, irreversible ops (prod deploy, secret rotation), and ambiguous scope.
 - Prefer **surgical diffs**; no drive-by refactors (`./coding-standards.md`).
 - Ask before expanding scope beyond the request.
-- Follow `./agent-contract.md`: ask product *what* once; do not renegotiate modular *how* on routine tasks.
+- Follow `./agent-contract.md` and `./working-style.md`: ask product *what* + working style once; do not renegotiate modular *how* on routine tasks; obey stored Working style to accelerate.
 
 ### Description — communicate clearly with the agent
 
@@ -47,7 +47,7 @@ This is **how we use AI while coding**. Product AI runtimes (sales agents, tools
 
 | Skill | Use when |
 |-------|----------|
-| `scaffold-repo` | Create a new modular repo (closed product interview) |
+| `scaffold-repo` | Create a new modular repo (closed tech interview + materialize) |
 | `sync-standards` | Link product → local harness |
 | `implement-code` | Feature or fix implementation |
 | `test-code` | Add or harden tests |
@@ -59,7 +59,10 @@ Harness-only agent template: `agents/harness-docs-reviewer.md` (pointer / no-mir
 ## Related
 
 - `./agent-contract.md`
+- `./working-style.md`
+- `./scaffold-stack-materialization.md`
 - `./coding-standards.md`
 - `./profiles/modular-architecture.md`
 - `./harness-sync-discipline.md`
 - `./getting-started.md`
+- `./harness-excellence-checklist.md`

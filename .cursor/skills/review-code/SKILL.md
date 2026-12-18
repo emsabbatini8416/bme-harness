@@ -17,7 +17,7 @@ description: >-
 ## Load
 
 1. Product `AGENTS.md`, `docs/context-loading.md`.
-2. `{harness_path}/docs/profiles/modular-architecture.md`, `solid-principles.md`, `coding-standards.md`, `security.md`.
+2. `{harness_path}/docs/agent-contract.md`, `profiles/modular-architecture.md`, `solid-principles.md`, `coding-standards.md`, `security.md`.
 3. Product domain docs for the touched surface.
 4. `{harness_path}/docs/ai-fluency.md` when judging AI-assisted changes.
 
@@ -31,7 +31,20 @@ description: >-
 - [ ] Tests cover the risk for non-trivial logic
 - [ ] Docs updated when boundaries/behavior changed
 - [ ] No live secrets or PII in the diff
+- [ ] No silent contradiction of harness modular without an ADR
 
 ## Output
 
 Short **PASS / FAIL** with evidence (paths). List must-fix vs nice-to-have. Do not rewrite the whole PR unless asked.
+
+## Memory
+
+Obey product Working style. Flag missing Working style updates when the PR changes process norms. On process correction in-review → patch `AGENTS.md` Working style same turn.
+
+## Done when (fail-closed)
+
+- [ ] Explicit **PASS** or **FAIL** verdict
+- [ ] Evidence paths cited for each must-fix
+- [ ] Agent-contract / modular / Working style violations called out when present
+- [ ] No drive-by rewrite of the whole PR unless requested
+- [ ] Process corrections (if any) written into `AGENTS.md` Working style

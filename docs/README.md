@@ -1,13 +1,16 @@
 # bme-harness documentation
 
-**Harness = how** (modular structure, SOLID, sync, AI fluency, agent contract). **Product repos = what** (stack, domain, runtime matrices).
+**Harness = how** (modular structure, SOLID, sync, AI fluency, agent contract, stack materialization playbooks). **Product repos = what** (stack, domain, runtime matrices).
 
 ## Canonical (start here — keep this set small)
 
 | Doc | Topic |
 |-----|-------|
 | [getting-started.md](./getting-started.md) | From-scratch bootstrap |
-| [agent-contract.md](./agent-contract.md) | Ask once / execute / escape hatch |
+| [agent-contract.md](./agent-contract.md) | Ask once / execute / escape hatch (HARD STOP on blank stack) |
+| [working-style.md](./working-style.md) | Remember human prefs; accelerate later chats |
+| [scaffold-stack-materialization.md](./scaffold-stack-materialization.md) | Wire interview-chosen stack into modular layout |
+| [harness-excellence-checklist.md](./harness-excellence-checklist.md) | Definition of Done for harness ≥ 0.5.1 |
 | [ai-fluency.md](./ai-fluency.md) | 4Ds — how humans and agents collaborate |
 | [profiles/modular-architecture.md](./profiles/modular-architecture.md) | Modular profile (web + mobile) |
 | [solid-principles.md](./solid-principles.md) | SOLID |
@@ -36,12 +39,14 @@ Load when the task needs them — **not** required to bootstrap a repo.
 | [api-conventions.md](./api-conventions.md) | Zod, errors, idempotency, versioning |
 | [security.md](./security.md) | Vendor-neutral security principles |
 | [observability.md](./observability.md) | Correlation ids, health, no secrets in logs |
+| [evals/scaffold-smoke.md](./evals/scaffold-smoke.md) | End-to-end scaffold smoke eval |
+| [evals/scaffold-behavior.md](./evals/scaffold-behavior.md) | Post-scaffold behavioral 5-check (ask / stop / remember) |
 
 ## Skills
 
 | Skill | Topic |
 |-------|-------|
-| `scaffold-repo` | New modular repo (closed product interview) |
+| `scaffold-repo` | New modular repo (closed tech interview + materialize) |
 | `sync-standards` | Link product → harness |
 | `implement-code` | Feature / fix implementation |
 | `test-code` | Tests / regression coverage |

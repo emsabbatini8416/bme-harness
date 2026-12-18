@@ -1,0 +1,27 @@
+---
+description: Fail-closed memory — update AGENTS.md Working style on process corrections
+alwaysApply: true
+---
+
+# Working style memory (fail-closed)
+
+Follow `{harness_path}/docs/working-style.md` (resolve `harness_path` from product `docs/bme-harness.md`, default `../bme-harness`).
+
+## On every task
+
+1. Load product `AGENTS.md` → **Working style** (create awareness if missing).
+2. **Obey** it (commits, language, scope, when to ask) over generic helpfulness.
+
+## On process correction (mandatory)
+
+Triggers: “de ahora en más”, “siempre”, “nunca”, “preferí”, “no vuelvas a…”, or any standing process policy.
+
+**Same turn — fail-closed:**
+
+1. Acknowledge briefly.
+2. **Patch** `AGENTS.md` Working style table (create section if absent).
+3. Continue obeying the new preference.
+
+Saying “ok” in chat **without** editing `AGENTS.md` is a **failed** task for memory discipline.
+
+Do not invent preferences. Do not keep process memory only in the chat thread.

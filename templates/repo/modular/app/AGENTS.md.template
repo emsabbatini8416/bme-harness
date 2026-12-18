@@ -2,28 +2,52 @@
 
 Standards: local **bme-harness** via **`docs/bme-harness.md`**. Brand/product visuals: local docs. Task routing: **`docs/context-loading.md`**.
 
-Agent behavior: `{harness_path}/docs/agent-contract.md` — interview product *what* once at scaffold; apply modular *how* day-to-day; layout exceptions only via ADR.
+Agent behavior: `{harness_path}/docs/agent-contract.md` + `{harness_path}/docs/working-style.md` — interview *what* + working style once; apply modular *how* day-to-day; obey Working style every task.
+
+## Vision
+
+{{PRODUCT_VISION}}
 
 ## Architecture profile
 
 `modular` (single-app variant) — `{harness_path}/docs/profiles/modular-architecture.md`.
 
-## Stack (product-owned)
+## Stack (product-owned — from scaffold interview; no harness default)
 
 | Layer | Choice |
 |-------|--------|
-| … | Fill in (from scaffold interview) |
+| Language | {{STACK_LANGUAGE}} |
+| Package manager | {{STACK_PACKAGE_MANAGER}} |
+| App runtime(s) | {{STACK_APP_RUNTIME}} |
+| Styling / UI kit | {{STACK_STYLING}} |
+| Data / auth / backend | {{STACK_DATA_AUTH}} |
+| Test runner | {{STACK_TEST_RUNNER}} |
 
 ## Surfaces
 
-Document single app / extra surfaces here (from scaffold interview).
+{{SURFACES_DESCRIPTION}}
+
+## Working style (human–agent) — always load
+
+| Preference | Value |
+|------------|--------|
+| Reply language | {{WS_REPLY_LANGUAGE}} |
+| Docs language | {{WS_DOCS_LANGUAGE}} |
+| Commits / push | {{WS_GIT_POLICY}} |
+| Scope | {{WS_SCOPE}} |
+| Speed vs polish | {{WS_SPEED}} |
+| Stop and ask when | {{WS_STOP_ASK}} |
+| Other | {{WS_OTHER}} |
+
+When the human corrects process, update this table in the same change.
 
 ## Layout map
 
 | Harness | Here |
 |---------|------|
-| Features | `features/<domain>/` or `components/sections/` |
-| Shared UI | `modules/ui` / `components/ui` |
+| Orchestration | `src/` (framework wired during materialization) |
+| Features | `features/<domain>/` |
+| Shared UI | `modules/ui` |
 
 Follow `{harness_path}/docs/frontend-quality.md` and `ui-rules.md` for public UI. Product brand: local `docs/visual-guidelines.md` when present.
 

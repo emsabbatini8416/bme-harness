@@ -3,28 +3,52 @@
 Product context lives here. Cross-cutting BME standards: local **bme-harness** — see **`docs/bme-harness.md`**.
 Use **`docs/context-loading.md`** to pick what to load.
 
-Agent behavior: `{harness_path}/docs/agent-contract.md` — interview product *what* once at scaffold; apply modular *how* day-to-day; layout exceptions only via ADR.
+Agent behavior: `{harness_path}/docs/agent-contract.md` + `{harness_path}/docs/working-style.md` — interview *what* + working style once; apply modular *how* day-to-day; obey Working style every task.
+
+## Vision
+
+{{PRODUCT_VISION}}
 
 ## Architecture profile
 
 `modular` — see `{harness_path}/docs/profiles/modular-architecture.md`.
 
-## Stack (product-owned)
+## Stack (product-owned — from scaffold interview; no harness default)
 
 | Layer | Choice |
 |-------|--------|
-| … | Fill in (from scaffold interview) |
+| Language | {{STACK_LANGUAGE}} |
+| Package manager | {{STACK_PACKAGE_MANAGER}} |
+| App runtime(s) | {{STACK_APP_RUNTIME}} |
+| Styling / UI kit | {{STACK_STYLING}} |
+| Data / auth / backend | {{STACK_DATA_AUTH}} |
+| Test runner | {{STACK_TEST_RUNNER}} |
 
 ## Surfaces
 
-Document separate apps / single app / MFE here (from scaffold interview).
+{{SURFACES_DESCRIPTION}}
+
+## Working style (human–agent) — always load
+
+| Preference | Value |
+|------------|--------|
+| Reply language | {{WS_REPLY_LANGUAGE}} |
+| Docs language | {{WS_DOCS_LANGUAGE}} |
+| Commits / push | {{WS_GIT_POLICY}} |
+| Scope | {{WS_SCOPE}} |
+| Speed vs polish | {{WS_SPEED}} |
+| Stop and ask when | {{WS_STOP_ASK}} |
+| Other | {{WS_OTHER}} |
+
+When the human corrects process, update this table in the same change.
 
 ## Harness ↔ this repo
 
 | Harness | Here |
 |---------|------|
-| Feature modules | `apps/*/features/<domain>/` |
+| Feature modules | `apps/*/features/<domain>/` and/or `features/<domain>/` |
 | Shared atomic UI | `packages/ui` |
+| Shared contracts | `packages/shared` |
 | Local standards | `docs/bme-harness.md` → `../bme-harness/docs/` |
 
 ## Docs

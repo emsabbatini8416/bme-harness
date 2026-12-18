@@ -12,6 +12,7 @@
 | File | Why |
 |------|-----|
 | `{harness_path}/docs/agent-contract.md` | Ask once / execute / escape hatch |
+| `{harness_path}/docs/working-style.md` | Remember human prefs; accelerate |
 | `{harness_path}/docs/ai-fluency.md` | 4Ds collaboration |
 | `{harness_path}/docs/profiles/modular-architecture.md` | Features/domains + shared UI |
 | `{harness_path}/docs/solid-principles.md` | Design bar |
@@ -25,6 +26,7 @@ Resolve `{harness_path}` from `docs/bme-harness.md` (default `../bme-harness`).
 
 | Task | Docs under `{harness_path}/docs/` |
 |------|-----------------------------------|
+| **Scaffold / new repo only** | `scaffold-stack-materialization.md`, `agent-contract.md` |
 | Any UI | `frontend-quality.md`, `ui-rules.md`, `frontend-architecture.md` |
 | Structure / TS | `profiles/modular-architecture.md`, `repo-structure.md`, `coding-standards.md` |
 | Backend | `backend-architecture.md`, `api-conventions.md` |

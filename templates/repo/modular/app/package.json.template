@@ -1,0 +1,12 @@
+{
+  "name": "{{PRODUCT_SLUG}}",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "echo \"Wire dev during stack materialization\"",
+    "build": "echo \"Wire build during stack materialization\"",
+    "lint": "echo \"Wire lint during stack materialization\"",
+    "typecheck": "echo \"Wire typecheck during stack materialization\"",
+    "test": "echo \"Wire test during stack materialization\""
+  }
+}

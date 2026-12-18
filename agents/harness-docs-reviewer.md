@@ -11,3 +11,5 @@
 - [ ] Exceptions are explicit (layout → product ADR, not silent drift)
 - [ ] context-loading / rules point at `{harness_path}/docs/...` including `agent-contract.md`
 - [ ] Day-to-day rules do not re-interview modular folder conventions
+- [ ] Scaffold materialization linked only for scaffold tasks; no invented default stack
+- [ ] `harness_version` matches harness `VERSION`
