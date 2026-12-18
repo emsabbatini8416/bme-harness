@@ -29,10 +29,10 @@ harness_version: <VERSION from harness>
 ```
 
 2. Ensure child **`.cursor/rules/`** (short alwaysApply) tell agents to load standards from `{harness_path}/docs/...` — especially:
-   - `day-to-day-modular.mdc` (includes agent-contract; no layout re-interview)
+   - `day-to-day-modular.mdc` (includes agent-contract + SOLID via harness docs; no layout re-interview)
    - `working-style-memory.mdc` (fail-closed: process corrections → patch `AGENTS.md` Working style same turn)
-   - `solid-principles.mdc`
    - `harness-docs-sync.mdc` (no-mirror / no-contradiction)
+   - Do **not** require a separate child `solid-principles.mdc` — day-to-day already points at `{harness_path}/docs/solid-principles.md`
 3. Ensure child **`docs/context-loading.md`** and **`AGENTS.md`** point at `{harness_path}/docs/...` for **modular** structure, SOLID, coding, FE quality, **`agent-contract.md`**, and **`ai-fluency.md`** — not stack/runtime matrices (those stay in product docs).
 4. Link **`scaffold-stack-materialization.md`** only under scaffold / new-repo task rows — not as default day-to-day load.
 5. If an old **`docs/harness/`** directory exists in the child, **delete it** (obsolete mirror).
